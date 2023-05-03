@@ -1,1 +1,4 @@
-Welcome to the architecture wiki!
+Welcome to CPS!
+
+![cps cps](./cps.svg)
+
